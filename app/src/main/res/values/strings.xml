@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">project162</string>
+    <string-array name="price_ranges">
+        <item>0-100</item>
+        <item>100-200</item>
+        <item>200-300</item>
+        <item>300-400</item>
+    </string-array>
+    <string-array name="time_ranges">
+        <item>0-10</item>
+        <item>10-20</item>
+        <item>20-30</item>
+        <item>30-40</item>
+    </string-array>
+    <string-array name="address_ranges">
+        <item>Ho Chi Minh City</item>
+        <item>Ha Noi capital</item>
+        <item>Da Nang city</item>
+        <item>Vung Tau city</item>
+    </string-array>
+
+</resources>
